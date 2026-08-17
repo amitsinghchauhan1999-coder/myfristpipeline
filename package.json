@@ -1,0 +1,12 @@
+{
+  "name": "aws-devops-starter",
+  "version": "1.0.0",
+  "description": "Starter app for learning AWS + DevOps automation",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
